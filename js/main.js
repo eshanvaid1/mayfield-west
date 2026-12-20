@@ -1,6 +1,6 @@
 // EDIT THIS: the address that receives messages, sign-ups and membership requests.
 // Every form on the site uses it.
-var CONTACT_EMAIL = "mayfieldwestresidents@gmail.com";
+var CONTACT_EMAIL = "hello@mayfieldwestresidents.ca";
 
 (function () {
   var root = document.documentElement;
