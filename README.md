@@ -1,4 +1,4 @@
-# Mayfield West Residents
+# Mayfield West Resident Association
 
 The website for residents of Mayfield West, Caledon, Ontario: https://mayfieldwestresidents.ca
 

@@ -73,13 +73,19 @@ var CONTACT_EMAIL = "hello@mayfieldwestresidents.ca";
       var subject = form.getAttribute("data-subject");
       var lines = [];
       Array.prototype.forEach.call(form.elements, function (field) {
-        if (!field.name || !field.value) return;
+        if (!field.name || !field.value || (field.type === "checkbox" && !field.checked)) return;
         if (field.name === "Topic") subject += ": " + field.value;
         lines.push(field.name + ": " + field.value);
       });
       location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n\n"));
       note.textContent = "Your email app should open with the message ready. Press send there to finish.";
     });
+  });
+
+  // Links such as contact.html?topic=issue choose the matching topic in the form
+  var topic = new URLSearchParams(location.search).get("topic");
+  document.querySelectorAll("option[data-topic]").forEach(function (option) {
+    if (option.getAttribute("data-topic") === topic) option.selected = true;
   });
 
   document.getElementById("year").textContent = new Date().getFullYear();
