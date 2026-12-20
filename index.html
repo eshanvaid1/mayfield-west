@@ -3,273 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mayfield West Residents</title>
-<meta name="description" content="Notices, events and local links for neighbours in Mayfield West, Caledon, Ontario.">
+<title>Mayfield West Residents | Caledon, Ontario</title>
+<meta name="description" content="News, events and local help for residents of Mayfield West in Caledon, Ontario.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --field:#1f4d3a; --field-dark:#143527; --wheat:#e3a72f; --sky:#eaf1f0;
-  --ink:#18211d; --muted:#4d5b54; --white:#fff; --line:#c9d6d1;
-  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif;
-  --body:"Public Sans","Segoe UI",Arial,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--sky)}
-a{color:var(--field)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--wheat);outline-offset:2px}
-.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
-h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
-h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;color:var(--field-dark)}
-h3{font-size:1.2rem;font-weight:800}
-
-header.site{background:var(--field-dark);color:var(--white)}
-header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1.5rem;padding-top:.9rem;padding-bottom:.9rem}
-.brand{font-family:var(--head);font-weight:800;font-size:1.15rem;color:var(--white);text-decoration:none}
-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin:0;padding:0}
-nav a{color:var(--white);text-decoration:none;padding:.25rem 0;border-bottom:2px solid transparent}
-nav a:hover{border-color:var(--wheat)}
-
-.hero{background:var(--field);color:var(--white);padding:4rem 0 0;overflow:hidden}
-.hero h1{font-weight:800;font-size:clamp(3rem,13vw,8rem);letter-spacing:-.03em;max-width:12ch}
-.hero p{max-width:34rem;font-size:1.2rem;margin:1.25rem 0 1.75rem}
-.btn{display:inline-block;background:var(--wheat);color:var(--ink);font-weight:600;padding:.75rem 1.4rem;border-radius:.4rem;text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer}
-.btn:hover{background:#f0b83f}
-.btn.ghost{background:transparent;color:var(--white);border:2px solid var(--white);margin-left:.5rem}
-.btn.ghost:hover{background:rgba(255,255,255,.12)}
-.horizon{display:block;width:100%;height:auto;margin-top:2.5rem}
-
-section{padding:3.5rem 0}
-section+section{border-top:1px solid var(--line)}
-.lead{color:var(--muted);max-width:38rem;margin:.6rem 0 2rem}
-
-/* notices */
-.notice{display:grid;grid-template-columns:7rem 1fr;gap:.5rem 1.5rem;padding:1.1rem 0;border-top:1px solid var(--line)}
-.notice:last-child{border-bottom:1px solid var(--line)}
-.notice time{font-weight:600;color:var(--field)}
-.notice p{margin:.25rem 0 0;color:var(--muted)}
-.tag{display:inline-block;background:var(--wheat);color:var(--ink);font-size:.8rem;font-weight:600;padding:.05rem .5rem;border-radius:.3rem;margin-left:.5rem;vertical-align:middle}
-
-/* events */
-.events{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
-.event{background:var(--white);border-left:6px solid var(--wheat);padding:1rem 1.2rem}
-.event .when{font-weight:600;color:var(--field)}
-.event p{margin:.35rem 0 0;color:var(--muted)}
-
-/* links */
-.links{display:grid;gap:2rem 3rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
-.links ul{list-style:none;margin:.75rem 0 0;padding:0}
-.links li{padding:.45rem 0;border-bottom:1px solid var(--line)}
-.emergency{background:var(--field-dark);color:var(--white);padding:1.25rem 1.5rem;border-radius:.4rem;margin-top:2.5rem}
-.emergency strong{color:var(--wheat)}
-
-/* contact */
-.contact{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));align-items:start}
-form{display:grid;gap:1rem}
-label{display:grid;gap:.3rem;font-weight:600}
-input,textarea,select{font:inherit;padding:.65rem .75rem;border:1px solid #8ea39a;border-radius:.35rem;background:var(--white);color:var(--ink);width:100%}
-textarea{min-height:8rem;resize:vertical}
-.note{font-size:.95rem;color:var(--muted)}
-
-footer{background:var(--field-dark);color:#d7e3de;padding:2rem 0;font-size:.95rem}
-footer a{color:var(--white)}
-
-@media (max-width:34rem){
-  .notice{grid-template-columns:1fr}
-  .btn.ghost{margin:.6rem 0 0}
-}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Libre+Franklin:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="#top">Mayfield West Residents</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="#notices">Notices</a></li>
-        <li><a href="#events">Events</a></li>
-        <li><a href="#links">Local links</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
+<body class="home">
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <div class="top"><div class="wrap">
+    <a class="brand" href="index.html"><svg viewBox="0 0 62 56" aria-hidden="true"><path d="M4 30 31 7l27 23" fill="none" stroke="#3d9bd6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="32" r="5" fill="#fff"/><circle cx="41" cy="32" r="5" fill="#fff"/><path d="M11 52c0-15 20-15 20 0 0-15 20-15 20 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><span>Mayfield West<small>Residents</small></span></a>
+    <div class="pills">
+      <a class="btn urgent" href="urgent-concerns.html">Urgent Concerns</a>
+      <a class="btn light" href="contact.html">Contact Us</a>
+      <details class="access">
+        <summary>Accessibility</summary>
+        <div>
+          <button type="button" data-a11y="larger">Larger text</button>
+          <button type="button" data-a11y="smaller">Smaller text</button>
+          <button type="button" data-a11y="contrast">High contrast on or off</button>
+          <button type="button" data-a11y="reset">Reset</button>
+        </div>
+      </details>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div></div>
+  <nav class="nav" id="nav" aria-label="Main"><div class="wrap">
+    <ul>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="news-events.html">News and Events</a></li>
+      <li><a href="membership.html">Membership</a></li>
+      <li><a href="collaborate.html">Collaborate</a></li>
+    </ul>
+  </div></nav>
 </header>
-
-<main id="top">
-  <div class="hero">
-    <div class="wrap">
-      <h1>Mayfield West</h1>
-      <p>A neighbourhood page for residents of Mayfield West in Caledon: notices, events and the local links you look up most.</p>
-      <a class="btn" href="#notices">See latest notices</a>
-      <a class="btn ghost" href="#contact">Send us a tip</a>
-    </div>
-    <!-- Simple horizon: farm fields giving way to rooftops -->
-    <svg class="horizon" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-      <path d="M0 95 Q150 60 300 85 T600 80 T900 90 T1200 70 V150 H0Z" fill="#2c6b50"/>
-      <path d="M0 115 Q200 90 400 108 T800 105 T1200 100 V150 H0Z" fill="#e3a72f" opacity=".9"/>
-      <g fill="#143527">
-        <path d="M640 150 V118 L665 100 L690 118 V150Z"/>
-        <path d="M700 150 V124 L722 108 L744 124 V150Z"/>
-        <path d="M754 150 V114 L782 94 L810 114 V150Z"/>
-        <path d="M822 150 V126 L844 112 L866 126 V150Z"/>
-        <path d="M878 150 V120 L903 102 L928 120 V150Z"/>
-        <rect x="948" y="104" width="10" height="46"/>
-        <path d="M968 150 V122 L990 108 L1012 122 V150Z"/>
-      </g>
-      <path d="M0 135 Q300 120 600 132 T1200 128 V150 H0Z" fill="#143527"/>
-    </svg>
-  </div>
-
-  <section id="notices">
-    <div class="wrap">
-      <h2>Notices</h2>
-      <p class="lead">Road work, community updates and reminders. Replace the examples below with real notices.</p>
-      <!-- EDIT: copy one .notice block per notice -->
-      <article class="notice">
-        <time datetime="2026-12-13">Dec 13, 2026</time>
-        <div>
-          <h3>Welcome to the Mayfield West neighbours page <span class="tag">Update</span></h3>
-          <p>This is where we will post community news. Have something to share? Use the contact form below.</p>
-        </div>
-      </article>
-      <article class="notice">
-        <time datetime="2026-12-14">Example</time>
-        <div>
-          <h3>Winter parking and snow clearing reminder</h3>
-          <p>Replace this with a real notice. Check the Town of Caledon website for current winter parking rules and snow clearing updates.</p>
-        </div>
-      </article>
-      <article class="notice">
-        <time datetime="2026-12-15">Example</time>
-        <div>
-          <h3>Road or construction work on your street</h3>
-          <p>Add the street, the dates and who to contact. Link to the official notice where possible.</p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section id="events">
-    <div class="wrap">
-      <h2>Upcoming events</h2>
-      <p class="lead">Neighbourhood gatherings, clean-ups and meetings. Add your own dates here.</p>
-      <!-- EDIT: copy one .event block per event -->
-      <div class="events">
-        <div class="event">
-          <div class="when">Date and time</div>
-          <h3>Neighbourhood meet-up</h3>
-          <p>Location to be confirmed. Replace with your first event.</p>
-        </div>
-        <div class="event">
-          <div class="when">Date and time</div>
-          <h3>Spring park clean-up</h3>
-          <p>Bring gloves. Replace with the park name and meeting spot.</p>
-        </div>
-        <div class="event">
-          <div class="when">Date and time</div>
-          <h3>Community meeting</h3>
-          <p>Add the topic, place and how to take part.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="links">
-    <div class="wrap">
-      <h2>Local links</h2>
-      <p class="lead">Official sites for services that affect Mayfield West residents.</p>
-      <div class="links">
-        <div>
-          <h3>Town of Caledon</h3>
-          <ul>
-            <li><a href="https://www.caledon.ca" rel="noopener">Town of Caledon home page</a></li>
-            <li><a href="https://www.caledon.ca" rel="noopener">Parks, recreation and facilities</a></li>
-            <li><a href="https://www.caledon.ca" rel="noopener">Planning and development notices</a></li>
-            <li><a href="https://www.caledon.ca" rel="noopener">Report a problem or contact the Town</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Region of Peel</h3>
-          <ul>
-            <li><a href="https://www.peelregion.ca" rel="noopener">Region of Peel home page</a></li>
-            <li><a href="https://www.peelregion.ca" rel="noopener">Waste collection and recycling</a></li>
-            <li><a href="https://www.peelregion.ca" rel="noopener">Water and regional roads</a></li>
-            <li><a href="https://www.peelregion.ca" rel="noopener">Public health and social services</a></li>
-          </ul>
-        </div>
-      </div>
-      <p class="note">These links go to each site's main page. Swap in direct links to the exact pages you want residents to reach.</p>
-      <div class="emergency">
-        <strong>In an emergency, call 911.</strong> This website is run by residents and is not an official government service.
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <h2>Get in touch</h2>
-      <p class="lead">Send a notice, an event or a question. We read every message.</p>
-      <div class="contact">
-        <form id="contact-form">
-          <label>Your name
-            <input type="text" name="name" autocomplete="name" required>
-          </label>
-          <label>Your email
-            <input type="email" name="email" autocomplete="email" required>
-          </label>
-          <label>What is this about?
-            <select name="topic">
-              <option>Share a notice</option>
-              <option>Suggest an event</option>
-              <option>Report a website issue</option>
-              <option>Something else</option>
-            </select>
-          </label>
-          <label>Message
-            <textarea name="message" required></textarea>
-          </label>
-          <button class="btn" type="submit">Send message</button>
-          <p class="note" id="form-note" role="status"></p>
-        </form>
-        <div>
-          <h3>Who runs this site</h3>
-          <p>Add a short line about who you are and why you started this page. Neighbours trust a real name.</p>
-          <p class="note">Tip: for a contact address that matches your domain, create one in your CanSpace email settings and put it in the script at the bottom of this file.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
+<main id="main">
+<section class="hero">
+  <video autoplay muted loop playsinline poster="images/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="video/hero.mp4" type="video/mp4"></video>
+  <button class="pause" type="button" aria-label="Pause background video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg></button>
   <div class="wrap">
-    <p>Mayfield West Residents is an independent neighbourhood site, not affiliated with the Town of Caledon or the Region of Peel.</p>
-    <p>&copy; <span id="year">2026</span> Mayfield West Residents. <a href="#top">Back to top</a></p>
+    <h1>Neighbours building a stronger Mayfield West</h1>
+    <p>Notices, events and the local contacts you look up most, for residents of Mayfield West in Caledon.</p>
+    <div class="actions"><a class="btn light" href="about.html">Learn About Us</a></div>
   </div>
-</footer>
+  <svg class="wave" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90C210-40 480-10 760 90s500 90 680 0v100H0z" fill="var(--blue)"/><path d="M0 140C220 10 480 20 760 108s500 80 680-8v90H0z" fill="var(--sky)"/></svg>
+</section>
 
-<script>
-// EDIT: put your real email address here (e.g. hello@yourdomain.ca)
-var CONTACT_EMAIL = "hello@example.ca";
+<section class="section sky"><div class="wrap split">
+  <img class="photo" src="images/kennedy-road.jpg" alt="Neighbours walking past shops and townhomes at Kennedy Road and Dougall Avenue in Mayfield West">
+  <div><svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="44" rx="3"/><path d="M8 25h48M20 6v12M32 6v12M44 6v12M18 35h6M29 35h6M40 35h6M18 45h6M29 45h6"/></svg><h2>Events</h2>
+    <p>Neighbourhood gatherings, clean-ups and meetings in Mayfield West.</p>
+    <p><strong>In the works:</strong></p>
+    <div class="acc">
+  <details>
+    <summary>Neighbourhood meet-up<span class="plus" aria-hidden="true"></span></summary>
+    <div class="body"><p>A casual get-together for new and long-time neighbours. Date and place to be announced.</p></div>
+  </details>
+  <details>
+    <summary>Spring park clean-up<span class="plus" aria-hidden="true"></span></summary>
+    <div class="body"><p>Bring gloves and help tidy up a local park. Date and meeting spot to be announced.</p></div>
+  </details>
+  <details>
+    <summary>Community meeting<span class="plus" aria-hidden="true"></span></summary>
+    <div class="body"><p>Talk through local topics and what we should work on next. Date, topic and place to be announced.</p></div>
+  </details>
+</div>
+    <div class="actions"><a class="btn" href="news-events.html">See news and events</a></div>
+  </div>
+</div></section>
 
-document.getElementById("year").textContent = new Date().getFullYear();
+<section class="section blue"><div class="wrap">
+  <div class="center"><svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="26" r="18"/><path d="m41 40 15 15"/></svg><h2>Find what you’re looking for</h2><p>Pick the option that fits you best.</p></div>
+  <div class="cards4">
+    <div class="choice"><img src="images/neighbours.jpg" alt="An older couple sitting together in a park" loading="lazy" style="object-position:70% center"><details><summary><span>I live in Mayfield West</span><span class="plus" aria-hidden="true"></span></summary><ul><li><a href="news-events.html">See the latest notices</a></li><li><a href="membership.html">Become a member</a></li><li><a href="urgent-concerns.html">Get help with a concern</a></li></ul></details></div>
+    <div class="choice"><img src="images/dog-walk.jpg" alt="A person walking a dog in a sunny park" loading="lazy" style="object-position:40% center"><details><summary><span>I’m new to the area</span><span class="plus" aria-hidden="true"></span></summary><ul><li><a href="about.html">About the neighbourhood</a></li><li><a href="contact.html#local-links">Town and Region services</a></li><li><a href="news-events.html#events">Meet your neighbours</a></li></ul></details></div>
+    <div class="choice"><img src="images/cycling.jpg" alt="Two people cycling along a tree-lined path" loading="lazy" style="object-position:35% center"><details><summary><span>I want to get involved</span><span class="plus" aria-hidden="true"></span></summary><ul><li><a href="collaborate.html">Ways to collaborate</a></li><li><a href="news-events.html#events">Help at an event</a></li><li><a href="membership.html">Become a member</a></li></ul></details></div>
+    <div class="choice"><img src="images/food-cupboard.jpg" alt="The Little Food Cupboard, a community food box in Caledon East" loading="lazy" style="object-position:center"><details><summary><span>I have something to share</span><span class="plus" aria-hidden="true"></span></summary><ul><li><a href="contact.html">Share a notice</a></li><li><a href="contact.html">Suggest an event</a></li><li><a href="contact.html">Report a website issue</a></li></ul></details></div>
+  </div>
+</div></section>
 
-// Opens the visitor's email app with the message filled in. No server needed.
-document.getElementById("contact-form").addEventListener("submit", function (e) {
-  e.preventDefault();
-  var f = e.target;
-  var subject = "Mayfield West site: " + f.topic.value;
-  var body = f.message.value + "\n\nFrom: " + f.name.value + " (" + f.email.value + ")";
-  window.location.href = "mailto:" + CONTACT_EMAIL +
-    "?subject=" + encodeURIComponent(subject) +
-    "&body=" + encodeURIComponent(body);
-  document.getElementById("form-note").textContent =
-    "Your email app should open with the message ready to send.";
-});
-</script>
+<section class="section"><div class="wrap"><div class="panel">
+  <div class="panel-in"><div class="center"><svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 8h26l10 10v34H20z"/><path d="M14 14v44h34M28 24h18M28 32h20M28 40h20"/></svg><h2>Read our latest news</h2></div>
+    <div class="feature">
+      <img src="images/badlands.jpg" alt="The red clay hills of the Cheltenham Badlands in Caledon at dusk" loading="lazy">
+      <div><span class="label">December 13, 2026</span><h3>Welcome to the Mayfield West neighbours page</h3><p>This is where we will post community news. Have something to share? Get in touch and let us know.</p><div class="actions"><a class="btn" href="news-events.html">Read all news</a></div></div>
+    </div>
+  </div>
+  <div class="strip"><div><h2>Share your story</h2><a class="btn" href="contact.html">Send us your story</a></div><p>Do you have a notice, an event or a story about life in Mayfield West? Send it in and we may feature it here.</p></div>
+</div></div></section>
+
+<section class="join">
+  <div class="wrap split">
+    <div><svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 26 32 6l26 20v32H6z"/><path d="m6 26 26 19 26-19"/></svg><h2>Join our email list</h2><p>Hear about Mayfield West news, notices and events.</p></div>
+    <div>
+      <form class="pill-form" data-subject="Email list sign-up">
+        <input type="email" name="Email" required autocomplete="email" placeholder="you@example.com" aria-label="Your email">
+        <button class="btn" type="submit">Submit</button>
+      </form>
+      <p class="form-note" role="status"></p>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C330 220 640 130 900 60s430-70 540 20v110H0z" fill="#fff"/><path d="M0 76C330 226 660 160 920 90s410-50 520 40v60H0z" fill="var(--blue)"/></svg>
+</section>
+
+<section class="section blue" style="padding-top:1rem"><div class="wrap">
+  <div class="center"><svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M24 46c0-7-8-9-8-20a16 16 0 0 1 32 0c0 11-8 13-8 20zM25 53h14M28 59h8"/></svg><h2>Good to know</h2></div>
+  <div class="cards3"><article class="post"><img src="images/winter.jpg" alt="Snow falling among evergreen trees" loading="lazy"><div><h3>Winter parking and snow clearing</h3><p>Check the Town of Caledon website for current winter parking rules and snow clearing updates before the next storm.</p><a class="more" href="https://www.caledon.ca">Town of Caledon</a></div></article><article class="post"><img src="images/kennedy-road.jpg" alt="Shops and townhomes at Kennedy Road and Dougall Avenue" loading="lazy"><div><h3>Road work near you</h3><p>Seen construction starting on your street? Tell us where and when, and we can share it with neighbours.</p><a class="more" href="contact.html">Send a notice</a></div></article><article class="post"><img src="images/little-library.jpg" alt="A little free library full of books on a tree trunk in Caledon East" loading="lazy"><div><h3>Good things nearby</h3><p>Little libraries, food cupboards, new shops: let us know what neighbours should hear about.</p><a class="more" href="contact.html">Share a tip</a></div></article></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <a class="brand" href="index.html"><svg viewBox="0 0 62 56" aria-hidden="true"><path d="M4 30 31 7l27 23" fill="none" stroke="#3d9bd6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="32" r="5" fill="#fff"/><circle cx="41" cy="32" r="5" fill="#fff"/><path d="M11 52c0-15 20-15 20 0 0-15 20-15 20 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><span>Mayfield West<small>Residents</small></span></a>
+      <p>An independent neighbourhood site run by residents of Mayfield West in Caledon, Ontario.</p>
+    </div>
+    <div>
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="news-events.html">News and Events</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="collaborate.html">Collaborate</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Get help</h2>
+      <ul>
+        <li>Emergency: <a href="tel:911">911</a></li>
+        <li><a href="urgent-concerns.html">Urgent Concerns</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="credits.html">Photo and video credits</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Join our email list</h2>
+      <span>Hear about local news and events.</span>
+      <form class="foot-form" data-subject="Email list sign-up">
+        <input type="email" name="Email" required autocomplete="email" placeholder="you@example.com" aria-label="Your email">
+        <button type="submit">Sign Up</button>
+      </form>
+      <p class="form-note" role="status"></p>
+    </div>
+  </div>
+  <p class="legal">Mayfield West Residents is not affiliated with the Town of Caledon or the Region of Peel. &copy; <span id="year">2026</span> Mayfield West Residents.</p>
+</div></footer>
+<script src="js/main.js"></script>
 </body>
 </html>
