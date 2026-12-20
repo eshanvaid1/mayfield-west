@@ -1,5 +1,5 @@
-// EDIT THIS: the address that receives messages, sign-ups and membership requests.
-// Every form on the site uses it.
+// EDIT THIS: the address that receives messages and email list sign-ups.
+// Every form uses it except membership, which saves to Google Forms.
 var CONTACT_EMAIL = "hello@mayfieldwestresidents.ca";
 
 (function () {
@@ -79,6 +79,26 @@ var CONTACT_EMAIL = "hello@mayfieldwestresidents.ca";
       });
       location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n\n"));
       note.textContent = "Your email app should open with the message ready. Press send there to finish.";
+    });
+  });
+
+  // The membership form saves to Google Forms. Field names (entry.123) match the questions there,
+  // so if a question is deleted and remade in Google Forms, update its name in membership.html.
+  document.querySelectorAll("form[data-google-form]").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var note = form.parentNode.querySelector(".form-note");
+      var button = form.querySelector("button");
+      var data = new URLSearchParams();
+      new FormData(form).forEach(function (value, name) { data.append(name, value.trim()); });
+      button.disabled = true;
+      note.textContent = "Sending...";
+      fetch(form.getAttribute("data-google-form"), { method: "POST", mode: "no-cors", body: data }).then(function () {
+        form.reset();
+        note.textContent = "Thank you for joining! We'll be in touch by email.";
+      }).catch(function () {
+        note.textContent = "Sorry, that didn't go through. Please check your connection and try again.";
+      }).then(function () { button.disabled = false; });
     });
   });
 

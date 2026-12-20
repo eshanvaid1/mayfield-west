@@ -44,6 +44,7 @@ a { color: #14659e; }
 .btn::after { content: "\2192"; color: var(--teal); transition: transform .2s; }
 .btn:hover { background: var(--navy); }
 .btn:hover::after { transform: translateX(4px); }
+.btn:disabled { opacity: .6; cursor: default; }
 .btn.light { background: var(--white); color: var(--navy); }
 .btn.light::after { color: var(--blue); }
 .btn.light:hover { background: var(--sky-3); }

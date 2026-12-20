@@ -19,4 +19,4 @@ The website for residents of Mayfield West, Caledon, Ontario: https://mayfieldwe
 
 The menu and footer are repeated in every page, so change them in each file.
 
-Forms open the visitor's email app with a message to the address in `CONTACT_EMAIL`, at the top of `js/main.js`.
+The membership form saves to Google Forms. The other forms open the visitor's email app with a message to the address in `CONTACT_EMAIL`, at the top of `js/main.js`.
