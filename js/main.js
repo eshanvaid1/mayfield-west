@@ -95,7 +95,7 @@ var CONTACT_EMAIL = "hello@mayfieldwestresidents.ca";
       note.textContent = "Sending...";
       fetch(form.getAttribute("data-google-form"), { method: "POST", mode: "no-cors", body: data }).then(function () {
         form.reset();
-        note.textContent = "Thank you for joining! We'll be in touch by email.";
+        note.textContent = form.getAttribute("data-success") || "Thank you for joining! We'll be in touch by email.";
       }).catch(function () {
         note.textContent = "Sorry, that didn't go through. Please check your connection and try again.";
       }).then(function () { button.disabled = false; });
